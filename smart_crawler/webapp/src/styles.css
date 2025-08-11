@@ -1,0 +1,10 @@
+body,html,#root { height:100%; margin:0; font-family: Inter, Arial, sans-serif; }
+.header { height:56px; background:#0f172a; color:white; display:flex; align-items:center; padding:0 16px; }
+.container { display:flex; height: calc(100% - 56px); }
+.left { width:380px; border-right:1px solid #e6e6e6; display:flex; flex-direction:column; background:#071023; color:#e6eef8; }
+.right { flex:1; display:flex; align-items:center; justify-content:center; background:#fafafa; }
+.controls { padding:8px; display:flex; gap:8px; }
+.prompt { width:100%; padding:8px; border-radius:4px; border:1px solid #ccc; }
+.log-area { flex:1; overflow:auto; padding:8px; font-family: monospace; font-size:13px; color:#dceefb; }
+.frame-img { max-width:100%; max-height:100%; border:1px solid #ccc; background:white; }
+.button { padding:8px 12px; border-radius:6px; cursor:pointer; }
